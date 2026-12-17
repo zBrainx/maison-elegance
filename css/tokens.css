@@ -1,0 +1,47 @@
+:root {
+  --fondo: #E8E4DE;
+  --superficie: #F3F0EB;
+  --tinta: #1C1A19;
+  --gris: #6E6660;
+  --gris-texto: #5E5853;
+  --linea: #CFC8BF;
+  --trazo-gigante: 1.5px;
+  --acento: #4A1E28;
+  --acento-hover: #6B2C3A;
+  --sobre-acento: #F7F5F1;
+  --bronce: #8C7355;
+
+  --display: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --titular: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --mono: "Jost", "Futura", system-ui, sans-serif;
+  --texto: "Jost", "Futura", system-ui, sans-serif;
+  --espaciado-mono: .12em;
+  --ajuste-titular: .5;
+  --escala-display: 1.15;
+
+  --t-xs: 0.72rem;
+  --t-s: 0.875rem;
+  --t-m: 1rem;
+  --t-l: 1.25rem;
+  --t-xl: 1.75rem;
+  --t-seccion: calc(clamp(4.2rem, 10vw, 9.5rem) * var(--escala-display));
+
+  --espacio: clamp(1.25rem, 3vw, 2.5rem);
+  --ancho: 1320px;
+  --curva: cubic-bezier(.2, .7, .1, 1);
+  --ease-out: cubic-bezier(.23, 1, .32, 1);
+  --ease-in-out: cubic-bezier(.77, 0, .175, 1);
+  --dur-hover: 260ms;
+  --dur-salida: 200ms;
+  --radio-s: 2px;
+  --radio-m: 4px;
+  --ease-revelar: cubic-bezier(.22, 1, .36, 1);
+  --cabecera: 64px;
+  --riel: 0px;
+}
+
+@media (min-width: 1024px) {
+  :root { --riel: 44px; }
+}
+
+@media (max-width: 600px) { :root { --trazo-gigante: 1px; } }

@@ -1,0 +1,1289 @@
+{
+  "version": 1,
+  "identidad": {
+    "nombre": "Maison Élégance",
+    "lema": "Alta costura para la noche, el altar y los quince años.",
+    "fundacion": 1994,
+    "ciudad": "Morelia",
+    "directora": "Inés Valdivia",
+    "historia": "La casa nació en un taller de dos mesas en el centro de Morelia, donde Inés Valdivia cosía vestidos de novia para las familias del barrio. Tres décadas después, el taller conserva las mismas mesas y suma bordadoras, patronistas y una sala de pruebas con espejos en arco.",
+    "filosofia": "Cada prenda se construye por capas, como una arquitectura: primero la estructura que sostiene, después la tela que cae y al final la luz que se cose a mano. Ninguna capa sobra y ninguna se esconde."
+  },
+  "tarifario": {
+    "moneda": "MXN",
+    "lineas": [
+      { "clave": "Gala", "nombre": "Gala", "precio": 18000 },
+      { "clave": "Novia", "nombre": "Novia", "precio": 35000 },
+      { "clave": "XV", "nombre": "Quince años", "precio": 18000 },
+      { "clave": "Coctel", "nombre": "Cóctel", "precio": 12000 }
+    ],
+    "tejidos": [
+      { "clave": "Satén", "nombre": "Satén", "precio": 2500 },
+      { "clave": "Organza", "nombre": "Organza", "precio": 3500 },
+      { "clave": "Seda", "nombre": "Seda", "precio": 4500 },
+      { "clave": "Tul bordado", "nombre": "Tul bordado", "precio": 4500 },
+      { "clave": "Encaje", "nombre": "Encaje", "precio": 6500 }
+    ],
+    "extras": [
+      { "clave": "bordado", "nombre": "Bordado", "precio": 8500, "soloPara": [] },
+      { "clave": "cristales", "nombre": "Cristales", "precio": 4500, "soloPara": [] },
+      { "clave": "capa", "nombre": "Capa", "precio": 2800, "soloPara": [] },
+      { "clave": "sobrefalda", "nombre": "Sobrefalda", "precio": 5000, "soloPara": ["XV"] },
+      { "clave": "tiara", "nombre": "Tiara", "precio": 1800, "soloPara": ["XV"] },
+      { "clave": "velo", "nombre": "Velo", "precio": 2000, "soloPara": ["Novia"] }
+    ],
+    "confecciones": [
+      { "clave": "estandar", "nombre": "Estándar", "precio": 0 },
+      { "clave": "medida", "nombre": "A medida", "precio": 5000 }
+    ]
+  },
+  "colecciones": [
+    {
+      "id": "COL-G1",
+      "nombre": "Nocturne",
+      "division": "Gala",
+      "temporada": "Otoño-Invierno",
+      "anio": 2026,
+      "inspiracion": "Los teatros de ópera a medianoche.",
+      "descripcion": "Terciopelos y satenes profundos para noches largas."
+    },
+    {
+      "id": "COL-G2",
+      "nombre": "Lumière d'Été",
+      "division": "Gala",
+      "temporada": "Primavera-Verano",
+      "anio": 2026,
+      "inspiracion": "La luz dorada de las seis de la tarde.",
+      "descripcion": "Sedas ligeras y tonos de champán para celebraciones al aire libre."
+    },
+    {
+      "id": "COL-N1",
+      "nombre": "Voile Blanc",
+      "division": "Novia",
+      "temporada": "Primavera-Verano",
+      "anio": 2026,
+      "inspiracion": "Las catedrales de cantera rosa.",
+      "descripcion": "Mikado, encaje y velos que se alargan como naves de iglesia."
+    },
+    {
+      "id": "COL-N2",
+      "nombre": "Jardin Secret",
+      "division": "Novia",
+      "temporada": "Otoño-Invierno",
+      "anio": 2025,
+      "inspiracion": "Los patios con glicinas de las casonas coloniales.",
+      "descripcion": "Organzas y bordados florales para bodas íntimas."
+    },
+    {
+      "id": "COL-X1",
+      "nombre": "Constelación",
+      "division": "XV",
+      "temporada": "Primavera-Verano",
+      "anio": 2026,
+      "inspiracion": "El cielo de la sierra en noche despejada.",
+      "descripcion": "Tules con cristales, siluetas de princesa y líneas modernas."
+    },
+    {
+      "id": "COL-X2",
+      "nombre": "Raíces de Seda",
+      "division": "XV",
+      "temporada": "Otoño-Invierno",
+      "anio": 2025,
+      "inspiracion": "Jardines, talavera y rebozos de las abuelas.",
+      "descripcion": "Bordados y colores de herencia mexicana con aire romántico."
+    }
+  ],
+  "prendas": [
+    {
+      "id": "HC-001",
+      "imagenes": ["recursos/prendas/HC-001.webp", "recursos/prendas/HC-001-espalda.webp", "recursos/prendas/HC-001-lateral.webp", "recursos/prendas/HC-001-detalle.webp"],
+      "nombre": "Nox",
+      "division": "Gala",
+      "categoria": "Noche",
+      "coleccionId": "COL-G1",
+      "descripcion": "Sirena de terciopelo con corpiño corazón y una lluvia de cristales que se enciende con cada paso.",
+      "inspiracion": "Un palco vacío después de la función.",
+      "material": "Terciopelo",
+      "color": "negro",
+      "silueta": "sirena",
+      "escote": "corazon",
+      "precioBase": 42000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "cristales"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "HC-002",
+      "imagenes": ["recursos/prendas/HC-002.webp", "recursos/prendas/HC-002-espalda.webp", "recursos/prendas/HC-002-lateral.webp", "recursos/prendas/HC-002-detalle.webp"],
+      "nombre": "Medianoche en Bellas Artes",
+      "division": "Gala",
+      "categoria": "Alfombra roja",
+      "coleccionId": "COL-G1",
+      "descripcion": "Columna de crepé con escote en V y capa ligera que cae desde los hombros.",
+      "inspiracion": "El telón azul del Palacio de Bellas Artes.",
+      "material": "Crepé",
+      "color": "azul royal",
+      "silueta": "columna",
+      "escote": "v",
+      "precioBase": 38500,
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "capas": [
+        "capa"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "HC-003",
+      "imagenes": ["recursos/prendas/HC-003.webp", "recursos/prendas/HC-003-espalda.webp", "recursos/prendas/HC-003-lateral.webp", "recursos/prendas/HC-003-detalle.webp"],
+      "nombre": "Brasa",
+      "division": "Gala",
+      "categoria": "Noche",
+      "coleccionId": "COL-G1",
+      "descripcion": "Satén borgoña con bajo bordado en hilo champán.",
+      "inspiracion": "Las últimas brasas de una chimenea.",
+      "material": "Satén",
+      "color": "borgoña",
+      "silueta": "sirena",
+      "escote": "v",
+      "precioBase": 45000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "bordado"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "HC-004",
+      "imagenes": ["recursos/prendas/HC-004.webp", "recursos/prendas/HC-004-espalda.webp", "recursos/prendas/HC-004-lateral.webp", "recursos/prendas/HC-004-detalle.webp"],
+      "nombre": "Ópalo",
+      "division": "Gala",
+      "categoria": "Gala",
+      "coleccionId": "COL-G1",
+      "descripcion": "Línea A de seda esmeralda con capa traslúcida y cristales en el talle.",
+      "inspiracion": "Piedras preciosas a la luz de una vela.",
+      "material": "Seda",
+      "color": "esmeralda",
+      "silueta": "linea-a",
+      "escote": "redondo",
+      "precioBase": 52000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "capa",
+        "cristales"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "HC-005",
+      "imagenes": ["recursos/prendas/HC-005.webp", "recursos/prendas/HC-005-espalda.webp", "recursos/prendas/HC-005-lateral.webp", "recursos/prendas/HC-005-detalle.webp"],
+      "nombre": "Aurora",
+      "division": "Gala",
+      "categoria": "Gala",
+      "coleccionId": "COL-G2",
+      "descripcion": "Organza champán con bordado floral en el bajo, ligera para bailar toda la noche.",
+      "inspiracion": "El primer rayo de sol sobre un trigal.",
+      "material": "Organza",
+      "color": "champagne",
+      "silueta": "linea-a",
+      "escote": "corazon",
+      "precioBase": 39000,
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "capas": [
+        "bordado"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "HC-006",
+      "imagenes": ["recursos/prendas/HC-006.webp", "recursos/prendas/HC-006-espalda.webp", "recursos/prendas/HC-006-lateral.webp", "recursos/prendas/HC-006-detalle.webp"],
+      "nombre": "Brisa",
+      "division": "Gala",
+      "categoria": "Cóctel",
+      "coleccionId": "COL-G2",
+      "descripcion": "Vestido de cóctel en crepé rosa, de corte limpio y sin adornos.",
+      "inspiracion": "Una tarde de terraza en verano.",
+      "material": "Crepé",
+      "color": "rosa",
+      "silueta": "columna",
+      "escote": "v",
+      "precioBase": 18500,
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "capas": [],
+      "destacado": false
+    },
+    {
+      "id": "HC-007",
+      "imagenes": ["recursos/prendas/HC-007.webp", "recursos/prendas/HC-007-espalda.webp", "recursos/prendas/HC-007-lateral.webp", "recursos/prendas/HC-007-detalle.webp"],
+      "nombre": "Solsticio",
+      "division": "Gala",
+      "categoria": "Gala",
+      "coleccionId": "COL-G2",
+      "descripcion": "Falda princesa de mikado azul con cristales dispersos como estrellas tempranas.",
+      "inspiracion": "El día más largo del año.",
+      "material": "Mikado",
+      "color": "azul royal",
+      "silueta": "princesa",
+      "escote": "corazon",
+      "precioBase": 48000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "cristales"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "HC-008",
+      "imagenes": ["recursos/prendas/HC-008.webp", "recursos/prendas/HC-008-espalda.webp", "recursos/prendas/HC-008-lateral.webp", "recursos/prendas/HC-008-detalle.webp"],
+      "nombre": "Ámbar",
+      "division": "Gala",
+      "categoria": "Alfombra roja",
+      "coleccionId": "COL-G2",
+      "descripcion": "Sirena de seda con capa al hombro para una entrada lenta.",
+      "inspiracion": "Resina dorada que guarda la luz.",
+      "material": "Seda",
+      "color": "champagne",
+      "silueta": "sirena",
+      "escote": "redondo",
+      "precioBase": 44000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "capa"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "BR-001",
+      "imagenes": ["recursos/prendas/BR-001.webp", "recursos/prendas/BR-001-espalda.webp", "recursos/prendas/BR-001-lateral.webp", "recursos/prendas/BR-001-detalle.webp"],
+      "nombre": "Promesa",
+      "division": "Novia",
+      "categoria": "Ceremonia",
+      "coleccionId": "COL-N1",
+      "descripcion": "Princesa de mikado con velo catedral y bordado de azahares en el bajo.",
+      "inspiracion": "El primer sí, dicho en voz baja.",
+      "material": "Mikado",
+      "color": "blanco óptico",
+      "silueta": "princesa",
+      "escote": "corazon",
+      "precioBase": 78000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "velo",
+        "bordado"
+      ],
+      "destacado": true,
+      "cola": "Catedral"
+    },
+    {
+      "id": "BR-002",
+      "imagenes": ["recursos/prendas/BR-002.webp", "recursos/prendas/BR-002-espalda.webp", "recursos/prendas/BR-002-lateral.webp", "recursos/prendas/BR-002-detalle.webp"],
+      "nombre": "Alba",
+      "division": "Novia",
+      "categoria": "Ceremonia",
+      "coleccionId": "COL-N1",
+      "descripcion": "Línea A de encaje marfil con escote en V y velo capilla.",
+      "inspiracion": "La luz que entra por un rosetón.",
+      "material": "Encaje",
+      "color": "marfil",
+      "silueta": "linea-a",
+      "escote": "v",
+      "precioBase": 65000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "velo"
+      ],
+      "destacado": false,
+      "cola": "Capilla"
+    },
+    {
+      "id": "BR-003",
+      "imagenes": ["recursos/prendas/BR-003.webp", "recursos/prendas/BR-003-espalda.webp", "recursos/prendas/BR-003-lateral.webp", "recursos/prendas/BR-003-detalle.webp"],
+      "nombre": "Silencio",
+      "division": "Novia",
+      "categoria": "Ceremonia",
+      "coleccionId": "COL-N1",
+      "descripcion": "Sirena de crepé sin adornos: todo está en el corte.",
+      "inspiracion": "Una nave vacía al amanecer.",
+      "material": "Crepé",
+      "color": "blanco óptico",
+      "silueta": "sirena",
+      "escote": "redondo",
+      "precioBase": 52000,
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "capas": [],
+      "destacado": false,
+      "cola": "Barrida"
+    },
+    {
+      "id": "BR-004",
+      "imagenes": ["recursos/prendas/BR-004.webp", "recursos/prendas/BR-004-espalda.webp", "recursos/prendas/BR-004-lateral.webp", "recursos/prendas/BR-004-detalle.webp"],
+      "nombre": "Catedral de Luz",
+      "division": "Novia",
+      "categoria": "Ceremonia",
+      "coleccionId": "COL-N1",
+      "descripcion": "Tul bordado con capa, cristales y velo real: la pieza más elaborada de la temporada.",
+      "inspiracion": "Las bóvedas de cantera de Morelia.",
+      "material": "Tul bordado",
+      "color": "marfil",
+      "silueta": "princesa",
+      "escote": "redondo",
+      "precioBase": 95000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "velo",
+        "cristales",
+        "capa"
+      ],
+      "destacado": false,
+      "cola": "Real"
+    },
+    {
+      "id": "BR-005",
+      "imagenes": ["recursos/prendas/BR-005.webp", "recursos/prendas/BR-005-espalda.webp", "recursos/prendas/BR-005-lateral.webp", "recursos/prendas/BR-005-detalle.webp"],
+      "nombre": "Glicina",
+      "division": "Novia",
+      "categoria": "Recepción",
+      "coleccionId": "COL-N2",
+      "descripcion": "Organza en rosa pálido con glicinas bordadas para una recepción en jardín.",
+      "inspiracion": "Un patio colonial en abril.",
+      "material": "Organza",
+      "color": "rosa",
+      "silueta": "linea-a",
+      "escote": "corazon",
+      "precioBase": 48000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "bordado"
+      ],
+      "destacado": false,
+      "cola": "Barrida"
+    },
+    {
+      "id": "BR-006",
+      "imagenes": ["recursos/prendas/BR-006.webp", "recursos/prendas/BR-006-espalda.webp", "recursos/prendas/BR-006-lateral.webp", "recursos/prendas/BR-006-detalle.webp"],
+      "nombre": "Abril",
+      "division": "Novia",
+      "categoria": "Civil",
+      "coleccionId": "COL-N2",
+      "descripcion": "Columna champán para boda civil, sencilla y precisa.",
+      "inspiracion": "Una firma en el registro civil, con sol de mediodía.",
+      "material": "Crepé",
+      "color": "champagne",
+      "silueta": "columna",
+      "escote": "v",
+      "precioBase": 32000,
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "capas": [],
+      "destacado": false,
+      "cola": "Sin cola"
+    },
+    {
+      "id": "BR-007",
+      "imagenes": ["recursos/prendas/BR-007.webp", "recursos/prendas/BR-007-espalda.webp", "recursos/prendas/BR-007-lateral.webp", "recursos/prendas/BR-007-detalle.webp"],
+      "nombre": "Madreselva",
+      "division": "Novia",
+      "categoria": "Ceremonia",
+      "coleccionId": "COL-N2",
+      "descripcion": "Sirena de encaje con velo capilla y flores bordadas que suben desde el bajo.",
+      "inspiracion": "Las enredaderas de una hacienda.",
+      "material": "Encaje",
+      "color": "marfil",
+      "silueta": "sirena",
+      "escote": "corazon",
+      "precioBase": 72000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "velo",
+        "bordado"
+      ],
+      "destacado": false,
+      "cola": "Capilla"
+    },
+    {
+      "id": "BR-008",
+      "imagenes": ["recursos/prendas/BR-008.webp", "recursos/prendas/BR-008-espalda.webp", "recursos/prendas/BR-008-lateral.webp", "recursos/prendas/BR-008-detalle.webp"],
+      "nombre": "Rocío",
+      "division": "Novia",
+      "categoria": "Recepción",
+      "coleccionId": "COL-N2",
+      "descripcion": "Seda blanca con capa de gasa para la recepción.",
+      "inspiracion": "Gotas de agua sobre una rosa blanca.",
+      "material": "Seda",
+      "color": "blanco óptico",
+      "silueta": "linea-a",
+      "escote": "redondo",
+      "precioBase": 55000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "capa"
+      ],
+      "destacado": false,
+      "cola": "Barrida"
+    },
+    {
+      "id": "XV-001",
+      "imagenes": ["recursos/prendas/XV-001.webp", "recursos/prendas/XV-001-espalda.webp", "recursos/prendas/XV-001-lateral.webp", "recursos/prendas/XV-001-detalle.webp"],
+      "nombre": "Reina de Abril",
+      "division": "XV",
+      "categoria": "Baile",
+      "coleccionId": "COL-X1",
+      "descripcion": "Princesa de tul rosa con tiara dorada y cristales en el corpiño.",
+      "inspiracion": "Un baile de palacio en primavera.",
+      "material": "Tul bordado",
+      "color": "rosa",
+      "silueta": "princesa",
+      "escote": "corazon",
+      "precioBase": 32000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "tiara",
+        "cristales"
+      ],
+      "destacado": true,
+      "tematica": "Royal Princess"
+    },
+    {
+      "id": "XV-002",
+      "imagenes": ["recursos/prendas/XV-002.webp", "recursos/prendas/XV-002-espalda.webp", "recursos/prendas/XV-002-lateral.webp", "recursos/prendas/XV-002-detalle.webp"],
+      "nombre": "Corona",
+      "division": "XV",
+      "categoria": "Baile",
+      "coleccionId": "COL-X1",
+      "descripcion": "Mikado borgoña con capa real y tiara.",
+      "inspiracion": "Los retratos de reinas en los museos.",
+      "material": "Mikado",
+      "color": "borgoña",
+      "silueta": "princesa",
+      "escote": "corazon",
+      "precioBase": 34500,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "tiara",
+        "capa"
+      ],
+      "destacado": false,
+      "tematica": "Royal Princess"
+    },
+    {
+      "id": "XV-003",
+      "imagenes": ["recursos/prendas/XV-003.webp", "recursos/prendas/XV-003-espalda.webp", "recursos/prendas/XV-003-lateral.webp", "recursos/prendas/XV-003-detalle.webp"],
+      "nombre": "Polaris",
+      "division": "XV",
+      "categoria": "Baile",
+      "coleccionId": "COL-X1",
+      "descripcion": "Tul champán con sobrefalda de organza y cristales que imitan estrellas.",
+      "inspiracion": "La estrella que guía a los viajeros.",
+      "material": "Tul bordado",
+      "color": "champagne",
+      "silueta": "princesa",
+      "escote": "corazon",
+      "precioBase": 29800,
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "capas": [
+        "cristales",
+        "sobrefalda"
+      ],
+      "destacado": false,
+      "tematica": "Celestial Dreams"
+    },
+    {
+      "id": "XV-004",
+      "imagenes": ["recursos/prendas/XV-004.webp", "recursos/prendas/XV-004-espalda.webp", "recursos/prendas/XV-004-lateral.webp", "recursos/prendas/XV-004-detalle.webp"],
+      "nombre": "Vía Láctea",
+      "division": "XV",
+      "categoria": "Baile",
+      "coleccionId": "COL-X1",
+      "descripcion": "Organza azul con cristales esparcidos como un cielo de sierra.",
+      "inspiracion": "Una noche despejada lejos de la ciudad.",
+      "material": "Organza",
+      "color": "azul royal",
+      "silueta": "princesa",
+      "escote": "corazon",
+      "precioBase": 31000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "cristales",
+        "tiara"
+      ],
+      "destacado": false,
+      "tematica": "Celestial Dreams"
+    },
+    {
+      "id": "XV-005",
+      "imagenes": ["recursos/prendas/XV-005.webp", "recursos/prendas/XV-005-espalda.webp", "recursos/prendas/XV-005-lateral.webp", "recursos/prendas/XV-005-detalle.webp"],
+      "nombre": "Luna Moderna",
+      "division": "XV",
+      "categoria": "Vals",
+      "coleccionId": "COL-X1",
+      "descripcion": "Sirena de satén marfil con escote en V, para quien prefiere líneas modernas.",
+      "inspiracion": "La luna en cuarto creciente.",
+      "material": "Satén",
+      "color": "marfil",
+      "silueta": "sirena",
+      "escote": "v",
+      "precioBase": 26500,
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "capas": [
+        "cristales"
+      ],
+      "destacado": false,
+      "tematica": "Modern Elegance"
+    },
+    {
+      "id": "XV-006",
+      "imagenes": ["recursos/prendas/XV-006.webp", "recursos/prendas/XV-006-espalda.webp", "recursos/prendas/XV-006-lateral.webp", "recursos/prendas/XV-006-detalle.webp"],
+      "nombre": "Geometría",
+      "division": "XV",
+      "categoria": "Vals",
+      "coleccionId": "COL-X1",
+      "descripcion": "Línea A esmeralda con capa traslúcida y cortes limpios.",
+      "inspiracion": "La arquitectura de cristal y concreto.",
+      "material": "Satén",
+      "color": "esmeralda",
+      "silueta": "linea-a",
+      "escote": "redondo",
+      "precioBase": 24000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "capa"
+      ],
+      "destacado": false,
+      "tematica": "Modern Elegance"
+    },
+    {
+      "id": "XV-007",
+      "imagenes": ["recursos/prendas/XV-007.webp", "recursos/prendas/XV-007-espalda.webp", "recursos/prendas/XV-007-lateral.webp", "recursos/prendas/XV-007-detalle.webp"],
+      "nombre": "Jardín de Dalias",
+      "division": "XV",
+      "categoria": "Baile",
+      "coleccionId": "COL-X2",
+      "descripcion": "Organza rosa con dalias bordadas y sobrefalda abierta.",
+      "inspiracion": "La flor nacional en un jardín de Coyoacán.",
+      "material": "Organza",
+      "color": "rosa",
+      "silueta": "princesa",
+      "escote": "corazon",
+      "precioBase": 33000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "bordado",
+        "sobrefalda"
+      ],
+      "destacado": false,
+      "tematica": "Enchanted Garden"
+    },
+    {
+      "id": "XV-008",
+      "imagenes": ["recursos/prendas/XV-008.webp", "recursos/prendas/XV-008-espalda.webp", "recursos/prendas/XV-008-lateral.webp", "recursos/prendas/XV-008-detalle.webp"],
+      "nombre": "Bosque Encantado",
+      "division": "XV",
+      "categoria": "Baile",
+      "coleccionId": "COL-X2",
+      "descripcion": "Tul esmeralda con bordado de hojas y tiara.",
+      "inspiracion": "Un bosque de oyameles en invierno.",
+      "material": "Tul bordado",
+      "color": "esmeralda",
+      "silueta": "princesa",
+      "escote": "v",
+      "precioBase": 35000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "bordado",
+        "tiara"
+      ],
+      "destacado": false,
+      "tematica": "Enchanted Garden"
+    },
+    {
+      "id": "XV-009",
+      "imagenes": ["recursos/prendas/XV-009.webp", "recursos/prendas/XV-009-espalda.webp", "recursos/prendas/XV-009-lateral.webp", "recursos/prendas/XV-009-detalle.webp"],
+      "nombre": "Talavera",
+      "division": "XV",
+      "categoria": "Baile",
+      "coleccionId": "COL-X2",
+      "descripcion": "Mikado azul con bordado inspirado en la talavera poblana.",
+      "inspiracion": "Los azulejos de una cocina antigua.",
+      "material": "Mikado",
+      "color": "azul royal",
+      "silueta": "princesa",
+      "escote": "redondo",
+      "precioBase": 36000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "bordado"
+      ],
+      "destacado": false,
+      "tematica": "Herencia Mexicana"
+    },
+    {
+      "id": "XV-010",
+      "imagenes": ["recursos/prendas/XV-010.webp", "recursos/prendas/XV-010-espalda.webp", "recursos/prendas/XV-010-lateral.webp", "recursos/prendas/XV-010-detalle.webp"],
+      "nombre": "Rebozo",
+      "division": "XV",
+      "categoria": "Vals",
+      "coleccionId": "COL-X2",
+      "descripcion": "Satén borgoña con capa que evoca un rebozo y bordado en el bajo.",
+      "inspiracion": "El rebozo de la abuela guardado en un baúl.",
+      "material": "Satén",
+      "color": "borgoña",
+      "silueta": "linea-a",
+      "escote": "corazon",
+      "precioBase": 30500,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "bordado",
+        "capa"
+      ],
+      "destacado": false,
+      "tematica": "Herencia Mexicana"
+    },
+    {
+      "id": "XV-011",
+      "imagenes": ["recursos/prendas/XV-011.webp", "recursos/prendas/XV-011-espalda.webp", "recursos/prendas/XV-011-lateral.webp", "recursos/prendas/XV-011-detalle.webp"],
+      "nombre": "Carta de Amor",
+      "division": "XV",
+      "categoria": "Vals",
+      "coleccionId": "COL-X2",
+      "descripcion": "Encaje rosa con sobrefalda y tiara delicada.",
+      "inspiracion": "Cartas guardadas en un cajón con lavanda.",
+      "material": "Encaje",
+      "color": "rosa",
+      "silueta": "linea-a",
+      "escote": "corazon",
+      "precioBase": 28000,
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "capas": [
+        "sobrefalda",
+        "tiara"
+      ],
+      "destacado": false,
+      "tematica": "Romantic Dreams"
+    },
+    {
+      "id": "XV-012",
+      "imagenes": ["recursos/prendas/XV-012.webp", "recursos/prendas/XV-012-espalda.webp", "recursos/prendas/XV-012-lateral.webp", "recursos/prendas/XV-012-detalle.webp"],
+      "nombre": "Suspiro",
+      "division": "XV",
+      "categoria": "Baile",
+      "coleccionId": "COL-X2",
+      "descripcion": "Organza champán con cristales y sobrefalda que se mueve con el vals.",
+      "inspiracion": "Un suspiro antes de entrar al salón.",
+      "material": "Organza",
+      "color": "champagne",
+      "silueta": "princesa",
+      "escote": "v",
+      "precioBase": 30000,
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "capas": [
+        "cristales",
+        "sobrefalda"
+      ],
+      "destacado": false,
+      "tematica": "Romantic Dreams"
+    }
+  ],
+  "editorial": {
+    "tecnicas": [
+      {
+        "id": "TEC-01",
+        "titulo": "Bordado a mano con hilo de seda",
+        "resumen": "Cada flor se dibuja primero sobre papel de seda y se borda punto por punto en el bastidor, con hilos que se tiñen en el propio taller.",
+        "horas": 120,
+        "dificultad": 5,
+        "materiales": [
+          "Hilo de seda",
+          "Bastidor de madera",
+          "Papel de seda",
+          "Agujas de bordar n.º 10"
+        ],
+        "pasos": [
+          "Se calca el dibujo sobre papel de seda y se hilvana sobre la tela tensada en el bastidor.",
+          "Se rellenan las formas grandes con punto satín y se marcan los contornos con punto atrás.",
+          "Se retira el papel hebra por hebra y se plancha el bordado del revés, sobre una toalla, para no aplastarlo."
+        ],
+        "prendas": [
+          "HC-003",
+          "BR-001",
+          "XV-009",
+          "XV-010"
+        ]
+      },
+      {
+        "id": "TEC-02",
+        "titulo": "Aplicación de cristales",
+        "resumen": "Los cristales no se pegan: se cosen uno a uno con hilo transparente, de más densos en el escote a más dispersos en la cola.",
+        "horas": 80,
+        "dificultad": 4,
+        "materiales": [
+          "Cristales de 2 a 6 mm",
+          "Hilo de nailon transparente",
+          "Cera de abeja",
+          "Pinzas"
+        ],
+        "pasos": [
+          "Se marca la lluvia de cristales con jaboncillo sobre la prenda montada en el maniquí.",
+          "Se encera el hilo para que no se enrede y se cose cada cristal con dos puntadas cruzadas.",
+          "Se revisa la prenda en movimiento: si un cristal se ladea, se vuelve a coser."
+        ],
+        "prendas": [
+          "HC-001",
+          "XV-003",
+          "XV-004",
+          "XV-012"
+        ]
+      },
+      {
+        "id": "TEC-03",
+        "titulo": "Corsetería con varillas",
+        "resumen": "El corpiño sostiene todo el vestido. Lleva una estructura interior de coutil y varillas que se ajusta en tres pruebas.",
+        "horas": 40,
+        "dificultad": 4,
+        "materiales": [
+          "Coutil de algodón",
+          "Varillas de acero en espiral",
+          "Cinta de refuerzo",
+          "Ojillos metálicos"
+        ],
+        "pasos": [
+          "Se corta el patrón en coutil y se cose la estructura con canales para cada varilla.",
+          "Se insertan las varillas y se prueba sobre el cuerpo para marcar ajustes.",
+          "Se forra con la tela exterior y se une a la falda por la cintura."
+        ],
+        "prendas": [
+          "HC-001",
+          "XV-002",
+          "XV-005"
+        ]
+      },
+      {
+        "id": "TEC-04",
+        "titulo": "Encaje aplicado",
+        "resumen": "Los motivos se recortan a mano de una pieza de encaje y se recomponen sobre tul, para que las flores sigan la línea del cuerpo.",
+        "horas": 90,
+        "dificultad": 5,
+        "materiales": [
+          "Encaje Chantilly",
+          "Tul de seda",
+          "Tijeras de punta fina",
+          "Hilo de algodón mercerizado"
+        ],
+        "pasos": [
+          "Se recortan los motivos del encaje siguiendo el borde de cada flor.",
+          "Se acomodan sobre el tul en el maniquí, con alfileres, hasta lograr una composición continua.",
+          "Se cosen con puntada invisible y se recorta el tul sobrante por debajo."
+        ],
+        "prendas": [
+          "BR-002",
+          "BR-007",
+          "XV-011"
+        ]
+      },
+      {
+        "id": "TEC-05",
+        "titulo": "Drapeado sobre maniquí",
+        "resumen": "Sin patrón previo: la tela se modela directamente sobre el maniquí y los pliegues se fijan con alfileres antes de cortar.",
+        "horas": 24,
+        "dificultad": 3,
+        "materiales": [
+          "Crepé de seda",
+          "Maniquí de costura",
+          "Alfileres de seda",
+          "Cinta de marcar"
+        ],
+        "pasos": [
+          "Se marca con cinta la línea de escote, cintura y cadera sobre el maniquí.",
+          "Se coloca la tela al hilo y se forman los pliegues hasta que caen solos.",
+          "Se marcan las costuras con hilván, se retira la tela y se pasa a patrón de papel."
+        ],
+        "prendas": [
+          "HC-002",
+          "HC-006",
+          "BR-003"
+        ]
+      },
+      {
+        "id": "TEC-06",
+        "titulo": "Volumen con capas de tul",
+        "resumen": "Una falda princesa lleva hasta ocho capas de tul de distinta rigidez. El volumen sale de las capas, no de un aro.",
+        "horas": 30,
+        "dificultad": 3,
+        "materiales": [
+          "Tul rígido",
+          "Tul suave",
+          "Crinolina",
+          "Cinta de cintura"
+        ],
+        "pasos": [
+          "Se cortan las capas en círculo completo, de la más rígida (interior) a la más suave (exterior).",
+          "Se fruncen por separado y se montan escalonadas sobre la cinta de cintura.",
+          "Se igualan los bajos con la prenda colgada durante una noche, para que el tul se asiente."
+        ],
+        "prendas": [
+          "XV-001",
+          "XV-008",
+          "BR-004",
+          "XV-003"
+        ]
+      }
+    ],
+    "eventos": [
+      {
+        "id": "EVT-01",
+        "titulo": "Desfile Nocturne",
+        "resumen": "La colección Otoño-Invierno se presentó en el escenario del teatro, con la sala a oscuras y un solo haz de luz sobre la pasarela.",
+        "fecha": "2026-03-21",
+        "hora": "20:00",
+        "lugar": "Teatro Ocampo",
+        "ciudad": "Morelia",
+        "clase": "Desfile",
+        "coleccionId": "COL-G1",
+        "cupo": 300,
+        "prendas": [
+          "HC-001",
+          "HC-002",
+          "HC-003"
+        ]
+      },
+      {
+        "id": "EVT-02",
+        "titulo": "Semana Nupcial de Morelia",
+        "resumen": "Tres días de pruebas abiertas y citas con las patronistas. Voile Blanc se mostró completa por primera vez.",
+        "fecha": "2026-09-12",
+        "hora": "11:00",
+        "lugar": "Centro de Convenciones",
+        "ciudad": "Morelia",
+        "clase": "Feria",
+        "coleccionId": "COL-N1",
+        "prendas": [
+          "BR-001",
+          "BR-002",
+          "BR-004"
+        ]
+      },
+      {
+        "id": "EVT-03",
+        "titulo": "Quince años: presentación privada",
+        "resumen": "Una tarde en el atelier para quinceañeras y sus familias: Constelación de cerca, prueba de tiaras y toma de medidas.",
+        "fecha": "2027-04-17",
+        "hora": "17:00",
+        "lugar": "Atelier Maison Élégance",
+        "ciudad": "Morelia",
+        "clase": "Presentación privada",
+        "coleccionId": "COL-X1",
+        "cupo": 24,
+        "prendas": [
+          "XV-001",
+          "XV-003",
+          "XV-004"
+        ]
+      },
+      {
+        "id": "EVT-04",
+        "titulo": "Desfile Lumière d'Été",
+        "resumen": "La colección Primavera-Verano se presenta al aire libre, en el patio del palacio, al caer la tarde.",
+        "fecha": "2027-06-05",
+        "hora": "19:30",
+        "lugar": "Palacio Clavijero",
+        "ciudad": "Morelia",
+        "clase": "Desfile",
+        "coleccionId": "COL-G2",
+        "cupo": 250,
+        "prendas": [
+          "HC-005",
+          "HC-006",
+          "HC-007",
+          "HC-008"
+        ]
+      }
+    ],
+    "articulos": [
+      {
+        "id": "ART-01",
+        "titulo": "La silueta antes que el color",
+        "resumen": "Princesa, línea A, sirena o columna: cómo elegir la forma del vestido según el evento y la manera de moverse.",
+        "autor": "Inés Valdivia",
+        "cargo": "Directora creativa",
+        "fecha": "2026-11-20",
+        "seccion": "Guía",
+        "prendas": [
+          "HC-001",
+          "HC-006",
+          "XV-003"
+        ],
+        "cuerpo": [
+          {
+            "p": "Cuando una clienta llega al taller casi siempre trae un color en la cabeza. Nosotras le pedimos que lo deje en la puerta un momento. El color se cambia en una tarde; la silueta decide cómo va a caminar, sentarse y bailar toda la noche."
+          },
+          {
+            "h": "Princesa y línea A"
+          },
+          {
+            "p": "La princesa marca la cintura y abre la falda con capas de tul. Es la silueta de los quince años y de las bodas de catedral: ocupa espacio y lo celebra. La línea A es su versión tranquila, con la falda que se abre desde la cintura sin volumen interior. Funciona en casi cualquier evento y deja moverse con libertad."
+          },
+          {
+            "h": "Sirena y columna"
+          },
+          {
+            "p": "La sirena se ajusta hasta la rodilla y se abre en la cola. Pide postura y pasos cortos, y a cambio da la imagen más dramática de una gala. La columna cae recta, sin cortes en la cintura; es la más sobria y la más difícil de construir, porque no hay dónde esconder un error de patrón."
+          },
+          {
+            "cita": "El color se cambia en una tarde; la silueta decide toda la noche."
+          },
+          {
+            "p": "Por eso la primera prueba siempre es en manta, sin color ni bordado. Si la silueta funciona en tela cruda, funcionará en seda."
+          }
+        ]
+      },
+      {
+        "id": "ART-02",
+        "titulo": "Terciopelo: la tela que guarda la noche",
+        "resumen": "Por qué Nocturne se cortó casi entera en terciopelo y qué cuidados pide una tela que absorbe la luz.",
+        "autor": "Renata Ochoa",
+        "cargo": "Jefa de patronaje",
+        "fecha": "2026-10-08",
+        "seccion": "Materiales",
+        "prendas": [
+          "HC-001"
+        ],
+        "cuerpo": [
+          {
+            "p": "El terciopelo tiene pelo, y el pelo tiene dirección. Si se corta una pieza al revés que otra, en la pasarela se ven dos negros distintos. Por eso en Nocturne todas las piezas se cortaron en el mismo sentido, aunque eso gastó casi un tercio más de tela."
+          },
+          {
+            "h": "Un negro que absorbe"
+          },
+          {
+            "p": "Un satén negro refleja la luz; el terciopelo la absorbe. Sobre esa superficie mate, los cristales de Nox parecen flotar. Es el mismo principio de un escenario a oscuras con un solo reflector."
+          },
+          {
+            "p": "La tela tampoco se plancha: se vaporiza colgada, sin tocarla, para no aplastar el pelo. Las costuras se abren con los dedos y una aguja de vapor, y cada prueba se hace con la prenda en el maniquí, nunca extendida sobre la mesa."
+          },
+          {
+            "cita": "Sobre una superficie mate, los cristales parecen flotar."
+          }
+        ]
+      },
+      {
+        "id": "ART-03",
+        "titulo": "Quince años sin disfraz",
+        "resumen": "El vestido de quince no tiene que parecer de otra época. Tres decisiones para que se parezca a quien lo usa.",
+        "autor": "Lucía Barragán",
+        "cargo": "Editora",
+        "fecha": "2026-09-25",
+        "seccion": "Quince años",
+        "prendas": [
+          "XV-005",
+          "XV-006",
+          "XV-009"
+        ],
+        "cuerpo": [
+          {
+            "p": "Durante años el vestido de quince fue casi un uniforme: mucho volumen, mucho brillo y un rosa obligatorio. En el taller preferimos empezar por una conversación con la quinceañera, sin la familia en la sala, y preguntarle qué música va a bailar."
+          },
+          {
+            "h": "Tres decisiones"
+          },
+          {
+            "p": "La primera es la silueta: no todas quieren una princesa. Luna Moderna es línea A en satén, sin crinolina. La segunda es el color, que puede salir de un objeto querido, como el azul de una talavera de la abuela. La tercera es un detalle propio: un bordado con las iniciales, una flor de su jardín o una capa para el vals."
+          },
+          {
+            "cita": "Antes de hablar de telas, le preguntamos qué música va a bailar."
+          },
+          {
+            "p": "El resultado sigue siendo un vestido de fiesta, pero ella no se siente disfrazada en sus fotos diez años después."
+          }
+        ]
+      },
+      {
+        "id": "ART-04",
+        "titulo": "El velo: largo, caída y tradición",
+        "resumen": "Del velo de hombros al de catedral: qué largo elegir según el vestido, la iglesia y la manera de entrar.",
+        "autor": "Inés Valdivia",
+        "cargo": "Directora creativa",
+        "fecha": "2026-08-14",
+        "seccion": "Novias",
+        "prendas": [
+          "BR-001",
+          "BR-002",
+          "BR-004",
+          "BR-007"
+        ],
+        "cuerpo": [
+          {
+            "p": "Un velo cambia la silueta completa de una novia. Visto de espaldas, muchas veces es lo que más se recuerda de la entrada, porque es lo que ven los invitados durante todo el pasillo."
+          },
+          {
+            "h": "Tres largos"
+          },
+          {
+            "p": "El velo de hombros acompaña vestidos sencillos y bodas civiles. El de vals llega a la rodilla y deja ver la falda. El de catedral supera la cola del vestido y pide un pasillo largo y alguien que lo acomode en cada escalón."
+          },
+          {
+            "p": "En el taller los cortamos en tul de seda, que cae más suave que el de nailon, y rematamos la orilla con un hilo apenas visible o con el mismo encaje del vestido."
+          },
+          {
+            "cita": "De espaldas, el velo es lo que todos ven durante la entrada."
+          }
+        ]
+      },
+      {
+        "id": "ART-05",
+        "titulo": "Las tres pruebas de un vestido",
+        "resumen": "Qué pasa en cada visita al taller, desde la manta cruda hasta el último bajo, y por qué no conviene saltarse ninguna.",
+        "autor": "Renata Ochoa",
+        "cargo": "Jefa de patronaje",
+        "fecha": "2026-07-02",
+        "seccion": "Taller",
+        "prendas": [
+          "BR-003",
+          "HC-002"
+        ],
+        "cuerpo": [
+          {
+            "p": "Un vestido a medida pasa por tres pruebas. En la primera se prueba una versión en manta de algodón, cruda y llena de marcas de jaboncillo. Ahí se corrigen la silueta y las proporciones."
+          },
+          {
+            "h": "De la manta a la seda"
+          },
+          {
+            "p": "En la segunda prueba ya está la tela definitiva, armada con hilvanes. Se ajusta el corpiño y se revisa cómo cae la falda al caminar. En la tercera, el vestido está terminado salvo el bajo, que se marca con los zapatos del evento puestos."
+          },
+          {
+            "p": "Entre la primera y la última suelen pasar entre ocho y doce semanas. Cuando una prueba se salta para ganar tiempo, el error aparece justo en el bordado, que es lo más caro de rehacer."
+          }
+        ]
+      },
+      {
+        "id": "ART-06",
+        "titulo": "Guardar un vestido después de la fiesta",
+        "resumen": "Limpieza, papel libre de ácido y una caja que respire: lo que pedimos a cada clienta cuando se lleva su vestido.",
+        "autor": "Lucía Barragán",
+        "cargo": "Editora",
+        "fecha": "2026-05-19",
+        "seccion": "Cuidados",
+        "prendas": [
+          "BR-004",
+          "XV-001"
+        ],
+        "cuerpo": [
+          {
+            "p": "Un vestido bien guardado puede llegar entero a la siguiente generación. El primer paso es llevarlo a limpieza en las dos semanas siguientes al evento: las manchas de azúcar no se ven, pero amarillean con los años."
+          },
+          {
+            "h": "Sin plástico"
+          },
+          {
+            "p": "La bolsa de plástico del tintorero guarda humedad. El vestido se dobla sobre papel libre de ácido, con papel también entre cada pliegue, y se guarda en una caja de cartón que respire, lejos del sol y del baño."
+          },
+          {
+            "cita": "Las manchas de azúcar no se ven, pero amarillean con los años."
+          },
+          {
+            "p": "Una vez al año conviene abrir la caja y cambiar los pliegues de lugar, para que la tela no se marque siempre en la misma línea."
+          }
+        ]
+      }
+    ]
+  },
+  "clientes": [
+    {
+      "id": "CLI-001",
+      "nombre": "Valeria Ortega Ruiz",
+      "correo": "valeria.ortega@ejemplo.mx",
+      "telefono": "443 555 0101",
+      "pais": "México",
+      "favoritos": []
+    },
+    {
+      "id": "CLI-002",
+      "nombre": "Daniela Méndez Solís",
+      "correo": "daniela.mendez@ejemplo.mx",
+      "telefono": "715 555 0102",
+      "pais": "México",
+      "favoritos": []
+    },
+    {
+      "id": "CLI-003",
+      "nombre": "Mariana Ríos Calderón",
+      "correo": "mariana.rios@ejemplo.mx",
+      "telefono": "+57 601 555 0103",
+      "pais": "Colombia",
+      "favoritos": []
+    }
+  ],
+  "cotizaciones": [
+    {
+      "id": "COT-001",
+      "clienteId": "CLI-002",
+      "fecha": "2026-10-03",
+      "configuracion": {
+        "linea": "XV",
+        "silueta": "princesa",
+        "color": "rosa",
+        "escote": "corazon",
+        "tejido": "Tul bordado",
+        "extras": [
+          "cristales",
+          "tiara"
+        ],
+        "confeccion": "medida",
+        "total": 33800,
+        "medidas": {
+          "busto": 86,
+          "cintura": 68,
+          "cadera": 94
+        },
+        "origen": null
+      },
+      "renglones": [
+        {
+          "concepto": "Base",
+          "detalle": "Quince años",
+          "importe": 18000
+        },
+        {
+          "concepto": "Tejido",
+          "detalle": "Tul bordado",
+          "importe": 4500
+        },
+        {
+          "concepto": "Complemento",
+          "detalle": "Cristales",
+          "importe": 4500
+        },
+        {
+          "concepto": "Complemento",
+          "detalle": "Tiara",
+          "importe": 1800
+        },
+        {
+          "concepto": "Confección",
+          "detalle": "A medida",
+          "importe": 5000
+        }
+      ],
+      "total": 33800,
+      "prendaOrigen": null
+    }
+  ],
+  "encargos": [
+    {
+      "id": "ENC-001",
+      "cotizacionId": "COT-001",
+      "clienteId": "CLI-002",
+      "fechaInicio": "2026-10-12",
+      "completadas": 3,
+      "historial": [
+        {
+          "etapa": "Consulta y medidas",
+          "fecha": "2026-10-12T11:00"
+        },
+        {
+          "etapa": "Patronaje",
+          "fecha": "2026-10-24T13:00"
+        },
+        {
+          "etapa": "Elaboración",
+          "fecha": "2026-11-20T17:00"
+        }
+      ]
+    }
+  ],
+  "citas": [
+    {
+      "id": "CIT-001",
+      "clienteId": "CLI-002",
+      "servicio": "Prueba de vestido",
+      "division": "XV",
+      "fecha": "2026-11-14",
+      "hora": "10:00",
+      "correo": "daniela.mendez@ejemplo.mx",
+      "prendaId": null,
+      "cotizacionId": "COT-001",
+      "estado": "realizada",
+      "historial": [
+        {
+          "estado": "pendiente",
+          "fecha": "2026-11-02T09:15"
+        },
+        {
+          "estado": "confirmada",
+          "fecha": "2026-11-03T10:00"
+        },
+        {
+          "estado": "realizada",
+          "fecha": "2026-11-14T11:00"
+        }
+      ]
+    },
+    {
+      "id": "CIT-002",
+      "clienteId": "CLI-001",
+      "servicio": "Asesoría de diseño",
+      "division": "Gala",
+      "fecha": "2027-01-16",
+      "hora": "12:00",
+      "correo": "valeria.ortega@ejemplo.mx",
+      "prendaId": "HC-001",
+      "cotizacionId": null,
+      "estado": "confirmada",
+      "historial": [
+        {
+          "estado": "pendiente",
+          "fecha": "2026-11-28T18:40"
+        },
+        {
+          "estado": "confirmada",
+          "fecha": "2026-11-30T10:05"
+        }
+      ]
+    },
+    {
+      "id": "CIT-003",
+      "clienteId": "CLI-003",
+      "servicio": "Toma de medidas",
+      "division": "Novia",
+      "fecha": "2027-01-23",
+      "hora": "11:00",
+      "correo": "mariana.rios@ejemplo.mx",
+      "prendaId": "BR-001",
+      "cotizacionId": null,
+      "estado": "pendiente",
+      "historial": [
+        {
+          "estado": "pendiente",
+          "fecha": "2026-12-01T20:10"
+        }
+      ]
+    }
+  ]
+}

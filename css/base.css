@@ -1,0 +1,163 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  padding-left: var(--riel); 
+  background: var(--fondo);
+  color: var(--tinta);
+  font-family: var(--texto);
+  font-weight: 400;
+  font-size: var(--t-m);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+
+
+h1, h2, h3 {
+  font-family: var(--titular);
+  font-size-adjust: var(--ajuste-titular);
+  font-weight: 400;
+  letter-spacing: .01em;
+  line-height: 1.05;
+  margin: 0;
+}
+p { margin: 0 0 1em; max-width: 64ch; }
+a { color: inherit; }
+img, svg { display: block; max-width: 100%; }
+
+button, input, select {
+  font: inherit;
+  color: inherit;
+}
+
+[tabindex="-1"]:focus { outline: none; }
+
+:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 3px;
+}
+
+.saltar {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  background: var(--acento);
+  color: var(--sobre-acento);
+  padding: .6rem 1rem;
+  z-index: 100;
+}
+.saltar:focus { top: 1rem; }
+
+.visualmente-oculto {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+
+.etiqueta {
+  font-family: var(--mono);
+  font-size: var(--t-xs);
+  font-weight: 400;
+  letter-spacing: var(--espaciado-mono);
+  text-transform: uppercase;
+  color: var(--gris-texto);
+  line-height: 1.4;
+  font-size-adjust: none; 
+}
+.etiqueta--enlace {
+  color: var(--tinta);
+  text-decoration: none;
+  border-bottom: 1px solid var(--bronce); 
+  padding-bottom: 1px;
+}
+.etiqueta--enlace:hover { color: var(--acento); }
+
+
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
+  min-height: 2.9rem;
+  padding: .8rem 1.5rem;
+  border: 1px solid var(--acento);
+  background: var(--acento);
+  color: var(--sobre-acento);
+  font-family: var(--mono);
+  font-size: .82rem;
+  font-weight: 500;
+  letter-spacing: var(--espaciado-mono);
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  transition: color var(--dur-hover) ease, border-color var(--dur-hover) ease, transform 160ms var(--ease-out);
+}
+.boton::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--acento-hover);
+  transform: translateX(-101%);
+  transition: transform var(--dur-salida) var(--ease-out); 
+}
+.boton--linea { background: transparent; color: var(--tinta); border-color: var(--tinta); }
+.boton--linea::before { background: var(--acento); }
+.boton[aria-pressed="true"] { background: var(--acento); color: var(--sobre-acento); border-color: var(--acento); }
+.boton:active { transform: scale(.97); } 
+@media (hover: hover) and (pointer: fine) {
+  .boton:hover::before { transform: translateX(0); transition-duration: 320ms; }
+  .boton:hover { border-color: var(--acento-hover); }
+  .boton--linea:hover { color: var(--sobre-acento); border-color: var(--acento); }
+}
+
+@media not ((hover: hover) and (pointer: fine)) {
+  .boton:active { background: var(--acento-hover); }
+  .boton--linea:active { background: var(--acento); color: var(--sobre-acento); border-color: var(--acento); }
+}
+.boton--chico { min-height: 2.4rem; padding: .5rem 1rem; font-size: .75rem; }
+
+.enlace {
+  color: var(--acento);
+  text-decoration: underline;
+  text-decoration-color: var(--bronce); 
+  text-underline-offset: .2em;
+}
+.enlace:hover { color: var(--acento-hover); }
+
+
+
+.boton, .menu-boton, .saltar, .estado, .contador, .marca__monograma,
+.pestanas__boton, .chip, .hero__pausa, .carrusel__flecha, .tarjeta__fav,
+.division__conteo, .opcion, .opcion__nombre::before,
+.atelier__capas button, .lista-capas button,
+.ficha__miniatura .escena-prenda, .medidor__cuadro {
+  border-radius: var(--radio-s);
+}
+.tarjeta__marco, .division__marco, .nota__marco, .pieza__marco, .destacado-evento__marco,
+.destacado-evento, .ficha__escenario, .atelier__escenario, .cotizacion, .registro,
+.pieza__afines a, .tabla-envoltura {
+  border-radius: var(--radio-m);
+}
+
+:is(.tarjeta__marco, .division__marco, .nota__marco, .pieza__marco, .destacado-evento__marco, .ficha__escenario) .escena-prenda {
+  border-radius: calc(var(--radio-m) - 1px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

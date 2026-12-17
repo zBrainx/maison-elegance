@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maison Élégance — Alta costura para gala, novia y quince años</title>
+  <meta name="description" content="Prototipo académico de una casa de alta costura ficticia: colecciones de gala, novia y XV años.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Jost:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%234A1E28'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='700' fill='%23F7F5F1' text-anchor='middle'%3EM%C3%89%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/vistas.css">
+  <link rel="stylesheet" href="css/atelier.css">
+  <link rel="stylesheet" href="css/editorial.css">
+  <link rel="stylesheet" href="css/inicio.css">
+  <link rel="stylesheet" href="css/gestion.css">
+  <link rel="stylesheet" href="css/revelar.css">
+  <link rel="stylesheet" href="css/pasarela.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#principal">Saltar al contenido</a>
+
+  
+  <div class="riel" aria-hidden="true">
+    <span class="riel__texto">Maison Élégance — Alta costura — Morelia</span>
+  </div>
+
+  <header class="cabecera" id="cabecera">
+    <a class="marca" href="#/" aria-label="Maison Élégance, ir al inicio">
+      <span class="marca__monograma" aria-hidden="true">MÉ</span>
+      <span class="marca__nombre">Maison Élégance</span>
+    </a>
+    <button class="menu-boton" id="menuBoton" aria-expanded="false" aria-controls="navPrincipal">Menú</button>
+    <nav class="nav" id="navPrincipal" aria-label="Principal">
+      <ul>
+        <li><a href="#/" data-ruta="inicio">La Maison</a></li>
+        <li><a href="#/catalogo" data-ruta="catalogo">Colecciones</a></li>
+        <li><a href="#/atelier" data-ruta="atelier">Atelier</a></li>
+        <li><a href="#/editorial" data-ruta="editorial">Editorial</a></li>
+        <li><a href="#/salon" data-ruta="salon">Citas</a></li>
+        <li><a href="#/mi-maison" data-ruta="mi-maison">Mi Maison <span class="contador" id="contadorFavoritos" aria-label="favoritos">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="principal" class="principal" tabindex="-1"></main>
+
+  <div class="estado" id="estado" role="status" aria-live="polite"></div>
+
+  <footer class="pie">
+    <p>Maison Élégance es una casa ficticia. Prototipo académico — TecNM, Instituto Tecnológico de Zitácuaro, AAD-2501. Todos los datos e ilustraciones son de elaboración propia.</p>
+    <a href="#/backstage" class="pie__backstage">Backstage (administración simulada)</a>
+  </footer>
+</body>
+</html>
